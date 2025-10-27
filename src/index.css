@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Google font for Bricolage Grotesque (optional fallback) */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;600;700&display=swap');
+
+/* Florisha Bold from public */
+@font-face {
+  font-family: 'Florisha';
+  src: url('/florishabold-drnv7.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+html, body, #root {
+  height: 100%;
+}
